@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+instance/*.sqlite*
+uploads/fish_images/*
+uploads/original_audio/*
+uploads/translated_audio/*
+uploads/tulu_audio/*
+!uploads/fish_images/.gitkeep
+!uploads/original_audio/.gitkeep
+!uploads/translated_audio/.gitkeep
+!uploads/tulu_audio/.gitkeep
